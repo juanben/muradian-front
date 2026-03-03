@@ -1,0 +1,7 @@
+{
+  "name": "FloriGest - Gestión de Inventario Florícola",
+  "description": "Sistema integral para la gestión de inventario, empleados y mezclas agroquímicas para una empresa florícola, con roles de Administrador, Supervisor y Empleado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
